@@ -11,4 +11,5 @@ Mac mini 2023 | RN4678 v1.23 | LN Accel, Gyro, Mag | 2 Byte | X | 512Hz | 60S | 
 Speed Test
 Equipment | Streaming Duration | Throughput | 
 --- | --- | --- | 
-Mac mini 2023 | 60S | 2200 Bytes| 
+Mac mini 2023 | 60S | 2200 Bytes | 
+iPhone X | 60S | 7460 Bytes |
