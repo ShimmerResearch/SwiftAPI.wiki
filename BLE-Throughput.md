@@ -1,8 +1,8 @@
 Test Result
 
-Equipment | Configuration | Packet Reception Rate |
---- | --- | --- |
-X | X | X% |
+Equipment | Sensors Enabled | Sampling Rate | Packet Reception Rate |
+--- | --- | --- | --- | 
+X | X | XHz | X% |
 
 Speed Test
 Equipment | Throughput | 
