@@ -7,6 +7,7 @@ iPhone X | 60S | 7460 Bytes |
 # Test Results For Different Sensor Configurations
 Equipment | Radio Type | Sensors Enabled | CRC Mode | Number of Bytes | Sampling Rate | Streaming Duration | Packet Reception Rate |
 --- | --- | --- | --- | --- | --- | --- | --- | 
+iPhone X | RN4678 v1.23 | ECG 24 Bit | 2 Bytes | 20 Bytes | 256Hz | 60S | 99% |
 iPhone X | RN4678 v1.23 | ECG 16 Bit | 0 Bytes | 14 Bytes | 256Hz | 60S | 99% |
 iPhone X | RN4678 v1.23 | ECG 16 Bit | 2 Bytes | 16 Bytes | 512Hz | 60S | 90% |
 iPhone X | RN4678 v1.23 | EMG | 2 Bytes | 13 Bytes | 512Hz | 60S | 99% |
