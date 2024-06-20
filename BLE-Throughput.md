@@ -21,3 +21,5 @@ Mac mini 2023 | RN4678 v1.23 | GSR, Optical Pulse (A13) | 2 Bytes | 10 Bytes | 2
 Mac mini 2023 | RN4678 v1.23 | LN Accel, Gyro, Mag | 2 Bytes | 26 Bytes | 256Hz | 60S | 33% |
 Mac mini 2023 | RN4678 v1.23 | LN Accel, Gyro, Mag | 2 Bytes | 26 Bytes | 51.2Hz | 60S | 100% |
 
+# Notes
+On the higher end of the throughput (e.g. 7000byte/sec for iPhone X), give a tolerance of up to +/- 8% to the PRR 
