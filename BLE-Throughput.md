@@ -1,11 +1,10 @@
-Test Result
-
-Speed Test
+# Speed Test
 Equipment | Streaming Duration | Throughput | 
 --- | --- | --- | 
 Mac mini 2023 | 60S | 2200 Bytes | 
 iPhone X | 60S | 7460 Bytes |
 
+# Test Results For Different Sensor Configurations
 Equipment | Radio Type | Sensors Enabled | CRC Mode | Number of Bytes | Sampling Rate | Streaming Duration | Packet Reception Rate |
 --- | --- | --- | --- | --- | --- | --- | --- | 
 iPhone X | RN4678 v1.23 | ECG 16 Bit | 0 Bytes | 14 Bytes | 256Hz | 60S | 99% |
