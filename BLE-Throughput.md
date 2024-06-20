@@ -21,9 +21,3 @@ Mac mini 2023 | RN4678 v1.23 | GSR, Optical Pulse (A13) | 2 Bytes | 10 Bytes | 2
 Mac mini 2023 | RN4678 v1.23 | LN Accel, Gyro, Mag | 2 Bytes | 26 Bytes | 256Hz | 60S | 33% |
 Mac mini 2023 | RN4678 v1.23 | LN Accel, Gyro, Mag | 2 Bytes | 26 Bytes | 51.2Hz | 60S | 100% |
 
-
-Speed Test
-Equipment | Streaming Duration | Throughput | 
---- | --- | --- | 
-Mac mini 2023 | 60S | 2200 Bytes | 
-iPhone X | 60S | 7460 Bytes |
