@@ -6,7 +6,7 @@ iPhone X | L&S 0.16.4 | RN4678 v1.23 | 60S | 7460 Bytes |
 iPhone 8 | L&S 0.16.4 | RN4678 v1.00.5 | 60S | 7740 Bytes |
 iPhone 8 | L&S 0.16.4 | RN4678 v1.23 | 60S | 8050 Bytes |
 
-# Test Results 1 For Different Sensor Configurations
+# Test Results 1 For Different Sensor Configurations (Shimmer3)
 Equipment | FW Version | Radio Type | Sensors Enabled | CRC Mode | Number of Bytes | Sampling Rate | Streaming Duration | Packet Reception Rate |
 --- | --- | --- | --- | --- | --- | --- | --- | --- |
 iPhone X | L&S 0.16.4 | RN4678 v1.23 | ECG 24 Bit | 2 Bytes | 20 Bytes | 256Hz | 60S | 99% |
@@ -32,9 +32,9 @@ Mac mini 2023 | L&S 0.16.4 | RN4678 v1.23 | GSR, Optical Pulse (A13) | 2 Bytes |
 Mac mini 2023 | L&S 0.16.4 | RN4678 v1.23 | LN Accel, Gyro, Mag | 2 Bytes | 26 Bytes | 256Hz | 60S | 33% |
 Mac mini 2023 | L&S 0.16.4 | RN4678 v1.23 | LN Accel, Gyro, Mag | 2 Bytes | 26 Bytes | 51.2Hz | 60S | 100% |
 
-# Test Results 2 For Different Sensor Configurations
-Equipment | FW Version | Radio Type | Sensors Enabled | CRC Mode | Number of Bytes | Sampling Rate | Streaming Duration | Packet Reception Rate |
---- | --- | --- | --- | --- | --- | --- | --- | --- |
+# Test Results 2 For Different Sensor Configurations (Shimmer3)
+Equipment | FW Version | Radio Type | Sensors Enabled | CRC Mode | Number of Bytes | Sampling Rate | Streaming Duration | Packet Reception Rate | MacOS Version | Distance between devices (approximate)
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 Mac Mini 2023 (M2) | L&S 0.16.4 | RN4678 v1.00.5 | LN Accel, Gyro, Mag, Batt Voltage | 1 Bytes | 25 Bytes | 256Hz | 60s | 98% | 15.3.1 | 2.5m
 Mac Mini 2023 (M2) | L&S 0.16.4 | RN4678 v1.23 | LN Accel, Gyro, Mag, Batt Voltage, ECG | 1 Bytes | 39 Bytes | 256Hz | 120s | 71% | 15.3.1 | 2.5m
 Mac Mini 2023 (M2) | L&S 0.16.4 | RN4678 v1.00.5 | LN Accel, WR Accel, Gyro, Mag, Batt Voltage | 1 Bytes | 31 Bytes | 512Hz | 60s | 42% | 15.3.1 | 2.5m
