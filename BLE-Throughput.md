@@ -67,5 +67,14 @@ Mac Mini 2023 (M2) | L&S 0.16.4 | RN4678 v1.23 | EXG Test Signal (16bit) | 2 Byt
 | iPhone X | Shimmer3R | L&S Shimmer3R v1.01.008 | IF820 v01.04.16.16 | LN Accel, GSR, PPG | 1 byte | 15 bytes | 128 Hz | 60 s | 100% | iOS 16.7.1 | 2.5 m |
 | iPhone X | Shimmer3R | L&S Shimmer3R v1.01.008 | IF820 v01.04.16.16 | LN Accel, GSR, PPG | 2 bytes | 16 bytes | 128 Hz | 60 s | 100% | iOS 16.7.1 | 2.5 m |
 
+<!-- throughput:ShimmerSwiftAPI_v1.1.0 -->
+# Test Results 5 For Different Sensor Configurations (Shimmer3, Shimmer3R)
+| Equipment | API Release | Shimmer Device | FW Version | Radio Type | Sensors Enabled | CRC Bytes | Number of Bytes | Sampling Rate | Streaming Duration | Packet Reception Rate | OS Version | Distance between devices (approximate) |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| iPhone X | ShimmerSwiftAPI_v1.1.0 | Shimmer3 | L&S Shimmer3 v1.01.009 | RN4678 v1.23 | LN Accel, GSR, PPG | 1 byte | 15 bytes | 128 Hz | 60 s | 100% | iOS 16.7.16 | 2.5 m |
+| iPhone X | ShimmerSwiftAPI_v1.1.0 | Shimmer3 | L&S Shimmer3 v1.01.009 | RN4678 v1.23 | LN Accel, GSR, PPG | 2 bytes | 16 bytes | 128 Hz | 60 s | 100% | iOS 16.7.16 | 2.5 m |
+| iPhone X | ShimmerSwiftAPI_v1.1.0 | Shimmer3R | L&S Shimmer3R v1.01.025 | IF820 v01.04.16.16 | LN Accel, GSR, PPG | 1 byte | 15 bytes | 128 Hz | 60 s | 100% | iOS 16.7.16 | 2.5 m |
+| iPhone X | ShimmerSwiftAPI_v1.1.0 | Shimmer3R | L&S Shimmer3R v1.01.025 | IF820 v01.04.16.16 | LN Accel, GSR, PPG | 2 bytes | 16 bytes | 128 Hz | 60 s | 100% | iOS 16.7.16 | 2.5 m |
+
 # Notes
 On the higher end of the throughput (e.g. 7000byte/sec for iPhone X), give a tolerance of up to +/- 8% to the PRR 
